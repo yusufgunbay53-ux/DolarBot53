@@ -1,0 +1,16 @@
+name: ShrinkMe_Para_Botu
+on:
+  schedule:
+    - cron: '*/3 * * * *' # Tam 3 dakikada bir
+  workflow_dispatch: 
+
+jobs:
+  hit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tikla
+        run: |
+          curl -L -X GET "https://shrinkme.click/mYlqjV" \
+          -H "Referer: https://www.google.com/" \
+          -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+          
